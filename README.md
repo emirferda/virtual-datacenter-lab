@@ -48,3 +48,15 @@ Bu lab çalışması ile:
 - Temel güvenlik yapılandırmaları
 
 ---
+
+## 📸 Proje Görselleri
+
+
+### 🧠 Lab Diyagramı
+![Lab Diagram](https://github.com/user-attachments/assets/6740e0c9-0307-4126-be92-ef0846af79d4)
+
+### 🖥️ vCenter Görünümü
+![vCenter](https://github.com/user-attachments/assets/56b7beb9-2eaa-4faa-8cc6-1ec14bd8c536)
+
+### ⚙️ Sistem Ekranı
+![System](https://github.com/user-attachments/assets/bb0958ca-6f3a-487c-bcbc-248bdb3e3124)
